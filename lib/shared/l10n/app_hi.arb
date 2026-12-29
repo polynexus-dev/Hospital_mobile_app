@@ -1,0 +1,43 @@
+{
+  "@@locale": "hi",
+  "appName": "192 हेल्थ सिस्टम",
+  "tagline": "आपका स्वास्थ्य और तंदुरुस्ती, हमेशा जुड़े रहें।",
+  "signInTitle": "अपने खाते में साइन इन करें",
+  "signInSubtitle": "ओटीपी प्राप्त करने के लिए अपना मोबाइल नंबर दर्ज करें",
+  "mobileAddressLabel": "मोबाइल नंबर",
+  "mobilePlaceholder": "10 अंकों का मोबाइल नंबर दर्ज करें",
+  "keepMeSignedIn": "मुझे साइन इन रखें",
+  "encryptedSession": "सुरक्षित सत्र",
+  "continueButton": "आगे बढ़ें",
+  "secureEncryptedAccess": "सुरक्षित, एन्क्रिप्टेड पहुंच",
+  "patientPortal": "मरीज़ पोर्टल",
+  "doctorAndStaff": "डॉक्टर और स्टाफ",
+  "patientClinicalAccess": "मरीज़ और क्लिनिकल एक्सेस",
+  "verifyOtp": "ओटीपी सत्यापित करें",
+  "otpSentTo": "{phone} पर भेजा गया 6 अंकों का ओटीपी दर्ज करें",
+  "@otpSentTo": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "resendOtp": "पुनः ओटीपी भेजें",
+  "verifyAndProceed": "सत्यापित करें और आगे बढ़ें",
+  "completeProfile": "प्रोफ़ाइल पूरा करें",
+  "firstName": "पहला नाम",
+  "lastName": "अंतिम नाम",
+  "dob": "जन्म तिथि",
+  "gender": "लिंग",
+  "email": "ईमेल पता",
+  "saveProfile": "प्रोफ़ाइल सहेजें",
+  "home": "होम",
+  "doctors": "डॉक्टर्स",
+  "appointments": "अपॉइंटमेंट",
+  "records": "रिकॉर्ड्स",
+  "profile": "प्रोफ़ाइल",
+  "designSystemTitle": "192 हेल्थ डिज़ाइन सिस्टम",
+  "retry": "पुनः प्रयास करें",
+  "cancel": "रद्द करें",
+  "confirm": "पुष्टि करें"
+}

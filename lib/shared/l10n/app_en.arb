@@ -1,0 +1,43 @@
+{
+  "@@locale": "en",
+  "appName": "192 Health System",
+  "tagline": "Your Health & Wellness, Always Connected.",
+  "signInTitle": "Sign in to your account",
+  "signInSubtitle": "Please enter your mobile number to receive an OTP",
+  "mobileAddressLabel": "MOBILE NUMBER",
+  "mobilePlaceholder": "Enter 10-digit mobile number",
+  "keepMeSignedIn": "Keep me signed in",
+  "encryptedSession": "Encrypted session",
+  "continueButton": "Continue",
+  "secureEncryptedAccess": "Secure, encrypted access",
+  "patientPortal": "Patient Portal",
+  "doctorAndStaff": "Doctor & Staff",
+  "patientClinicalAccess": "Patient & Clinical Access",
+  "verifyOtp": "Verify OTP",
+  "otpSentTo": "Enter 6-digit OTP sent to {phone}",
+  "@otpSentTo": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "resendOtp": "Resend OTP",
+  "verifyAndProceed": "Verify & Proceed",
+  "completeProfile": "Complete Profile",
+  "firstName": "First Name",
+  "lastName": "Last Name",
+  "dob": "Date of Birth",
+  "gender": "Gender",
+  "email": "Email Address",
+  "saveProfile": "Save Profile",
+  "home": "Home",
+  "doctors": "Doctors",
+  "appointments": "Appointments",
+  "records": "Records",
+  "profile": "Profile",
+  "designSystemTitle": "192 Health Design System",
+  "retry": "Retry",
+  "cancel": "Cancel",
+  "confirm": "Confirm"
+}

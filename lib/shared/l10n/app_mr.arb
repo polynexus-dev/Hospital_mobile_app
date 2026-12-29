@@ -1,0 +1,43 @@
+{
+  "@@locale": "mr",
+  "appName": "१९२ हेल्थ सिस्टम",
+  "tagline": "तुमचे आरोग्य आणि सुदृढता, नेहमी कनेक्ट केलेले.",
+  "signInTitle": "तुमच्या खात्यात साइन इन करा",
+  "signInSubtitle": "ओटीपी मिळवण्यासाठी तुमचा मोबाईल नंबर प्रविष्ट करा",
+  "mobileAddressLabel": "मोबाईल नंबर",
+  "mobilePlaceholder": "१० अंकी मोबाईल नंबर प्रविष्ट करा",
+  "keepMeSignedIn": "मला साइन इन ठेवा",
+  "encryptedSession": "सुरक्षित सत्र",
+  "continueButton": "पुढे चला",
+  "secureEncryptedAccess": "सुरक्षित, एनक्रिप्टेड प्रवेश",
+  "patientPortal": "पेशंट पोर्टल",
+  "doctorAndStaff": "डॉक्टर आणि स्टाफ",
+  "patientClinicalAccess": "पेशंट आणि क्लिनिकल ॲक्सेस",
+  "verifyOtp": "ओटीपी सत्यापित करा",
+  "otpSentTo": "{phone} वर पाठवलेला ६ अंकी ओटीपी टाका",
+  "@otpSentTo": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "resendOtp": "पुन्हा ओटीपी पाठवा",
+  "verifyAndProceed": "सत्यापित करा आणि पुढे जा",
+  "completeProfile": "प्रोफाईल पूर्ण करा",
+  "firstName": "पहिले नाव",
+  "lastName": "आडनाव",
+  "dob": "जन्मतारीख",
+  "gender": "लिंग",
+  "email": "ईमेल पत्ता",
+  "saveProfile": "प्रोफाईल जतन करा",
+  "home": "होम",
+  "doctors": "डॉक्टर्स",
+  "appointments": "अपॉइंटमेंट",
+  "records": "रेकॉर्ड्स",
+  "profile": "प्रोफाईल",
+  "designSystemTitle": "१९२ हेल्थ डिझाइन सिस्टम",
+  "retry": "पुन्हा प्रयत्न करा",
+  "cancel": "रद्द करा",
+  "confirm": "खात्री करा"
+}
